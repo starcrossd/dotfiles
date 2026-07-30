@@ -1,0 +1,7 @@
+-- ~/.config/hypr/hyprland.lua
+-- 0.55+ Lua config additions
+-- This runs alongside hyprland.conf — don't replace it, just drop this next to it
+
+-- 3-finger swipe workspace switching (replaces the old gestures {} block)
+hl.gesture({ fingers = 3, direction = "left",  action = "workspace", value = "e+1" })
+hl.gesture({ fingers = 3, direction = "right", action = "workspace", value = "e-1" })

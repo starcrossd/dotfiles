@@ -1,0 +1,99 @@
+/* IRONLILY waybar style — sharp, monochrome, semi-transparent glass */
+
+* {
+    font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font Mono", "Font Awesome 6 Free", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    min-height: 0;
+}
+
+#cava {
+    color: #f5f5f0;
+    background: rgba(20, 20, 20, 0.4);
+    border-radius: 3px;
+    margin: 4px 8px;
+    padding: 0 14px;
+    min-width: 120px;
+}
+
+window#waybar {
+    background: rgba(10, 10, 10, 0.55);
+    border: 2px solid rgba(245, 245, 240, 0.35);
+    border-radius: 4px;
+    color: #f5f5f0;
+}
+
+#workspaces {
+    background: rgba(20, 20, 20, 0.4);
+    border-radius: 3px;
+    margin: 4px 0 4px 4px;
+    padding: 0 4px;
+}
+
+#workspaces button {
+    color: rgba(245, 245, 240, 0.45);
+    padding: 0 8px;
+    border-radius: 2px;
+    background: transparent;
+}
+
+#workspaces button.active {
+    color: #f5f5f0;
+    background: rgba(245, 245, 240, 0.14);
+    border-bottom: 2px solid #f5f5f0;
+}
+
+#workspaces button:hover {
+    background: rgba(245, 245, 240, 0.1);
+    color: #f5f5f0;
+}
+
+#window {
+    color: rgba(245, 245, 240, 0.75);
+    padding: 0 10px;
+}
+
+#clock {
+    color: #f5f5f0;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 0 12px;
+}
+
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#battery,
+#tray {
+    color: #f5f5f0;
+    background: rgba(20, 20, 20, 0.4);
+    border-radius: 3px;
+    padding: 0 10px;
+    margin: 4px 2px;
+}
+
+#battery.warning {
+    color: #f5f5f0;
+}
+
+#battery.critical {
+    color: #d98a8a;
+    background: rgba(60, 20, 20, 0.5);
+}
+
+#pulseaudio.muted {
+    color: rgba(245, 245, 240, 0.4);
+}
+
+#network.disconnected {
+    color: #d98a8a;
+}
+
+#tray > .passive {
+    opacity: 0.6;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
